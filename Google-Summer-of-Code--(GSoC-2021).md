@@ -1,4 +1,4 @@
-Google Summer of Code is an annual open-source internship program sponsored by Google. This wiki page contains details specific to Orchestra's participation in GSoC. For more information about the competition, please see the [GSoC website]().
+Google Summer of Code is an annual open-source internship program sponsored by Google. This wiki page contains details specific to Orchestra's participation in GSoC. For more information about the competition, please see the [GSoC website](https://summerofcode.withgoogle.com/how-it-works/).
 
 # How to Apply
 Read [this document]() to learn how to apply for the GSoC program with Orchestra. Please also check out our [ideas list](GSoC-Ideas-Page).
