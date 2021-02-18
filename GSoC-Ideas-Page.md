@@ -13,7 +13,7 @@ To learn more about Orchestra with some examples and a getting started guide, or
 
 Orchestra has also been used in research projects (see publications).
 
-To be considered as a GSoC student, we ask you to make a small pull request to the `orchestra` repo - could be a simple bug fix, improving the documentation, etc. See e.g. "good first issue" GitHub issues.
+To be considered as a GSoC student, we ask you to make a small pull request to the `orchestra` repo - could be a simple bug fix, improving the documentation, etc. See e.g. "starter project" GitHub issues.
 
 # Project 1: Make Orchestra components extensible through Javascript library
 
