@@ -1,0 +1,18 @@
+# Resources
+* [GSoC Main Site](https://developers.google.com/open-source/soc/)
+* [GSoC Announcements](http://groups.google.com/group/google-summer-of-code-announce)
+
+# For Students
+* [GSoC Student Guide](https://google.github.io/gsocguides/student/)
+* [Hacking GSoC](https://www.freecodecamp.org/news/hacking-gsoc-how-to-gain-real-life-experience-and-support-open-source-b1e6a664f6e4/)
+* [What we expect from our students](https://google.github.io/gsocguides/student/time-management-for-students)
+* [Application Guidelines](https://developers.google.com/open-source/gsoc/faq)
+
+# For Mentors
+* [Mentor guide](https://google.github.io/gsocguides/mentor/)
+* [How to evaluate student proposals](https://google.github.io/gsocguides/mentor/selecting-a-student)
+* [Let Students Know What to Expect](https://google.github.io/gsocguides/mentor/setting-expectations)
+
+# Communication
+Email the org admin at aditya@b12.io to find out more about Orchestra and our projects. 
+Discussion mailing lists: <> - ask about our projects; join the community!
