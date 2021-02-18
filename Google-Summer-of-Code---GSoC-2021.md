@@ -5,7 +5,7 @@
 # For Students
 * [GSoC Student Guide](https://google.github.io/gsocguides/student/)
 * [Hacking GSoC](https://www.freecodecamp.org/news/hacking-gsoc-how-to-gain-real-life-experience-and-support-open-source-b1e6a664f6e4/)
-* [What we expect from our students](https://google.github.io/gsocguides/student/time-management-for-students)
+* [Student Expectations](https://google.github.io/gsocguides/student/time-management-for-students)
 * [Application Guidelines](https://developers.google.com/open-source/gsoc/faq)
 
 # For Mentors
