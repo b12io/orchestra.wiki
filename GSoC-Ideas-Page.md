@@ -121,7 +121,8 @@ Nice to have skills: React/Angular
 * Adam Marcus
 * Murat
 
-# Project 5: Improved onboarding experience for new users
+# Project 5: Implement step-by-step onboarding experience for new users
+
 ### Difficulty Level
  Easy
 
