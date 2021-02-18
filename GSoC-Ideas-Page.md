@@ -15,4 +15,81 @@ Orchestra has also been used in research projects (see publications).
 
 To be considered as a GSoC student, we ask you to make a small pull request to the `orchestra` repo - could be a simple bug fix, improving the documentation, etc. See e.g. "good first issue" GitHub issues.
 
+# Project 1: Make Orchestra components extensible through Javascript library
 
+### Difficulty Level
+ Intermediate
+
+### Background
+Orchestra provides a python library that provides a wide range of functionalities, from supporting automated repetitive, rules-based project tasks to support for automated staffing and project coordination (see our documentation for example use case). Currently, the interface for interacting with the Orchestra’s project management and task details view are exposed through an independent web application implemented in Orchestra. The only way for web platforms to extend Orchestra is through our APIs.
+
+### Goal
+This project focuses on making Orchestra front-end components extensible through Javascript library. This feature will allow web platforms to integrate with Orchestra without any need to build custom front-end components on top of our APIs.
+
+In this project, you will be expected to set up the initial infrastructure to make Orchestra’s front-end components extensible through a javascript library. Specifically, you will be required to expose the `Todolist` component (already implemented) through the library. You will also be required to implement an example project which uses this Todolist component using this library.
+
+For particularly motivated students, there are exciting stretch goals available (not required/expected):
+Option 1: Expose the Todolists QA interface that allows reviewers to provide contextual feedback. Just like, the TodoLists component the QA interface is also already implemented and the goal of this task is to make it extensible.
+Option 2:  Implement an interface for editing todos
+
+### Skills
+Essential skills: Python, Angular/React, HTML
+Nice to have skills: familiarity with web frameworks like django or flask
+
+### Potential Mentors
+Aditya Bharadwaj
+Adam Marcus
+Murat
+
+# Project 2: Allow SanityBot to automatically check-off to-dos
+### Difficulty Level
+Easy
+
+### Background
+
+Orchestra uses to-do lists (or checklists) to reduce mistakes by reminding workers about important to-do items to complete a task. In these to-do lists, related items are grouped and hierarchically nested. At the start of each project, a to-do list self-prunes to remove irrelevant to-do items based on some pre-defined conditions. This automation allows the to-do lists to adapt to dynamically changing project requirements. Currently, this automation step happens only at the start of a project. 
+
+SanityBot is an automation tool in Orchestra that periodically monitors the state of a project and alerts team members if something seems off. It runs sanity checks every few minutes based on various aspects of project status to determine what’s on track and what’s at risk. For example: If you’re close to missing a major deadline, SanityBot will alert team members via Slack that the project conditions aren’t being met. SanityBot can’t solve problems, but it makes it easier to identify them so you can scale your attention across more projects.
+
+### Goal
+
+In this project, you will be required to add implementation that will allow SanityBot to automatically check-off to-dos. This will allow SanityBot to manage project requirements at a micro-task level (to-dos).
+
+In this project, you will be expected to implement a way to semantically name and reference to-dos and check-off to-dos using SanityBot. You will also be required to implement an example project that shows how SanityBot can be configured to check-off to-dos.
+
+For particularly motivated students, there are exciting stretch goals available (not required/expected):
+Option 1: Implement a user interface to configure SanityBot to To-do mapping.
+
+### Skills
+Essential skills: Python
+Nice to have skills: familiarity with django and angular
+
+### Potential Mentors
+Aditya Bharadwaj
+Adam Marcus
+Murat
+
+# Project 3: Modernize Orchestra front-end components
+### Difficulty Level
+ Easy
+
+### Background
+
+One of the important goals on our development roadmap is to modernize the Orchestra front-end components. Currently, our front-end codebase uses Angular2. With the increasing adoption of ReactJS, we would like to start using React-based codebase by leveraging the modernized easy-to-use components exposed by an open-source library called metronome. 
+
+### Goal
+
+In this project, you will be required to migrate the front-end code from Angular to ReactJS piece by piece. Your primary goal will be to implement the Task management pane. 
+
+In this project, your primary goal will be to specifically modernize the Task management pane. 
+
+Stretch goal for exceptional students (not required/expected): modernize other components like available tasks, time card, etc.
+
+### Skills
+Essential skills: Javascript, React
+Nice to have skills: Angular, Python
+
+### Potential Mentors
+Aditya Bharadwaj
+Adam Marcus
+Murat
