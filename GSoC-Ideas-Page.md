@@ -123,7 +123,7 @@ Nice to have skills: React/Angular
 
 # Project 5: Improved onboarding experience for new users
 ### Difficulty Level
- Intermediate
+ Easy
 
 ### Background
 
