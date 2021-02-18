@@ -121,23 +121,22 @@ Nice to have skills: React/Angular
 * Adam Marcus
 * Murat
 
-# Project 5: Improvements the Aesthetics and Functionality of the Project Management page
+# Project 5: Improved onboarding experience for new users
 ### Difficulty Level
  Intermediate
 
 ### Background
 
-Project Management page in Orchestra allows project managers to oversee a project by visualizing the progress made on the series of interconnected tasks in a project. Currently, the project management page looks outdated by current UX standards and needs a revamp. Also, certain functionalities need to be optimized as well. For example, the dropdown search option on the Project Management page gets extremely slow as the number of projects increase in the database. Additionally, the only way to navigate from the Project Management page to task view is by copying the task id and changing the URL. There are a lot of functional elements like these which need some re-optimization and revamp.
+Currently, Orchestra does not have any interactive tutorial or onboarding experience to introduce new users to its features. Moreover, the documentation hasn't been able to keep up with the new features and is more catered towards a developer community. It is hard for non-technical users to understand how to use Orchestra.
 
 ### Goal
 
-In this project, you will be required to improve the aesthetics and functionality of the Project Management page in Orchestra. The project will involve implementation of new features, fixing up most of the high priority issues and refactoring code for Project Management page.
+In this project, you will be required to implement a user-friendly step-by-step onboarding experience. You will be using javascript libraries like [IntroJs](https://introjs.com/) or [Bootstrap Tour](http://bootstraptour.com/) to build an interactive tutorial. You will also need to add an example project to use for onboarding purpose. The onboarding experience should introduce new users to important Orchestra features and educate on how to use them.
 
-Stretch goal for exceptional students (not required/expected): modernize project management view using [metronome](https://github.com/b12io/metronome).
+Stretch goal for exceptional students (not required/expected): Add functionality to onboard existing users to new features.
 
 ### Skills
 Essential skills: Python, Javascript, HTML
-
 Nice to have skills: React/Angular
 
 ### Potential Mentors
