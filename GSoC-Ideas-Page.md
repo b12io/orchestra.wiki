@@ -37,9 +37,9 @@ Essential skills: Python, Angular/React, HTML
 Nice to have skills: familiarity with web frameworks like django or flask
 
 ### Potential Mentors
-Aditya Bharadwaj
-Adam Marcus
-Murat
+* Aditya Bharadwaj
+* Adam Marcus
+* Murat
 
 # Project 2: Allow SanityBot to automatically check-off to-dos
 ### Difficulty Level
@@ -65,9 +65,9 @@ Essential skills: Python
 Nice to have skills: familiarity with django and angular
 
 ### Potential Mentors
-Aditya Bharadwaj
-Adam Marcus
-Murat
+* Aditya Bharadwaj
+* Adam Marcus
+* Murat
 
 # Project 3: Modernize Orchestra front-end components
 ### Difficulty Level
@@ -90,6 +90,6 @@ Essential skills: Javascript, React
 Nice to have skills: Angular, Python
 
 ### Potential Mentors
-Aditya Bharadwaj
-Adam Marcus
-Murat
+* Aditya Bharadwaj
+* Adam Marcus
+* Murat
