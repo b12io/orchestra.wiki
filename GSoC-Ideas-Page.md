@@ -143,3 +143,11 @@ Nice to have skills: React/Angular
 * Aditya Bharadwaj
 * Adam Marcus
 * Murat
+
+# Project N: We are open to cool ideas from students
+
+We encourage students to play around with the Orchestra software, browse Orchestra's Github issues enhancements that seem critical, and
+suggest ideas you would like to work on. If your project idea, combines 3-5 significant features, we are willing to consider it. 
+
+### Potential Mentors
+ Depends on the project!
