@@ -96,3 +96,51 @@ Nice to have skills: Angular, Python
 * Aditya Bharadwaj
 * Adam Marcus
 * Murat
+
+# Project 4: Improvements the Aesthetics and Functionality of the Project Management page
+### Difficulty Level
+ Intermediate
+
+### Background
+
+Project Management page in Orchestra allows project managers to oversee a project by visualizing the progress made on the series of interconnected tasks in a project. Currently, the project management page looks outdated by current UX standards and needs a revamp. Also, certain functionalities need to be optimized as well. For example, the dropdown search option on the Project Management page gets extremely slow as the number of projects increase in the database. Additionally, the only way to navigate from the Project Management page to task view is by copying the task id and changing the URL. There are a lot of functional elements like these which need some re-optimization and revamp.
+
+### Goal
+
+In this project, you will be required to improve the aesthetics and functionality of the Project Management page in Orchestra. The project will involve implementation of new features, fixing up most of the high priority issues and refactoring code for Project Management page.
+
+Stretch goal for exceptional students (not required/expected): modernize project management view using [metronome](https://github.com/b12io/metronome).
+
+### Skills
+Essential skills: Python, Javascript, HTML
+
+Nice to have skills: React/Angular
+
+### Potential Mentors
+* Aditya Bharadwaj
+* Adam Marcus
+* Murat
+
+# Project 5: Improvements the Aesthetics and Functionality of the Project Management page
+### Difficulty Level
+ Intermediate
+
+### Background
+
+Project Management page in Orchestra allows project managers to oversee a project by visualizing the progress made on the series of interconnected tasks in a project. Currently, the project management page looks outdated by current UX standards and needs a revamp. Also, certain functionalities need to be optimized as well. For example, the dropdown search option on the Project Management page gets extremely slow as the number of projects increase in the database. Additionally, the only way to navigate from the Project Management page to task view is by copying the task id and changing the URL. There are a lot of functional elements like these which need some re-optimization and revamp.
+
+### Goal
+
+In this project, you will be required to improve the aesthetics and functionality of the Project Management page in Orchestra. The project will involve implementation of new features, fixing up most of the high priority issues and refactoring code for Project Management page.
+
+Stretch goal for exceptional students (not required/expected): modernize project management view using [metronome](https://github.com/b12io/metronome).
+
+### Skills
+Essential skills: Python, Javascript, HTML
+
+Nice to have skills: React/Angular
+
+### Potential Mentors
+* Aditya Bharadwaj
+* Adam Marcus
+* Murat
