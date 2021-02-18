@@ -4,7 +4,7 @@ Google Summer of Code is an annual open-source internship program sponsored by G
 Please check out our [ideas list](GSoC-Ideas-Page). To apply for the GSoC program with Orchestra follow these steps:
 * Find a [project](GSoC-Ideas-Page) you are interested in.
 * Get in contact with your potential mentors (listed in each project) as soon as possible to get started with your application.
-  * Use this Google Doc as a template to start your application. 
+  * Use [this Google Doc](https://docs.google.com/document/d/1P4WrmbunIYaamMaLRTazXbqwFvurOXlNuwVtYxUYnVs/edit?usp=sharing) as a template to start your application. 
 * Make sure you submit your application well before the deadline. Late submissions will NOT be considered.
 
 # Resources
