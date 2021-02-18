@@ -97,7 +97,7 @@ Nice to have skills: Angular, Python
 * Adam Marcus
 * Murat
 
-# Project 4: Improvements the Aesthetics and Functionality of the Project Management page
+# Project 4: Improving the Aesthetics and Functionality of the Project Management page
 ### Difficulty Level
  Intermediate
 
