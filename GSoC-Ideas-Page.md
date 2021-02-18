@@ -34,6 +34,7 @@ Option 2:  Implement an interface for editing todos
 
 ### Skills
 Essential skills: Python, Angular/React, HTML
+
 Nice to have skills: familiarity with web frameworks like django or flask
 
 ### Potential Mentors
@@ -41,7 +42,7 @@ Nice to have skills: familiarity with web frameworks like django or flask
 * Adam Marcus
 * Murat
 
-# Project 2: Allow SanityBot to automatically check-off to-dos
+# Project 2: Allow SanityBot to interact with to-dos
 ### Difficulty Level
 Easy
 
@@ -53,15 +54,16 @@ SanityBot is an automation tool in Orchestra that periodically monitors the stat
 
 ### Goal
 
-In this project, you will be required to add implementation that will allow SanityBot to automatically check-off to-dos. This will allow SanityBot to manage project requirements at a micro-task level (to-dos).
+In this project, you will be required to add implementation that will allow SanityBot to automatically create, remove, or check-off to-dos. This will allow SanityBot to manage project requirements at a micro-task level (to-dos). For example, if a to-do has not been completed by its due date, we want the ability to automatically create new to-dos that can guide the workers through the escalation management steps.
 
-In this project, you will be expected to implement a way to semantically name and reference to-dos and check-off to-dos using SanityBot. You will also be required to implement an example project that shows how SanityBot can be configured to check-off to-dos.
+In this project, you will be expected to 1) implement a way to semantically name and reference to-dos and 2) create, remove, and check-off to-dos using SanityBot. You will also be required to implement an example project that shows how SanityBot can be configured to check-off to-dos.
 
 For particularly motivated students, there are exciting stretch goals available (not required/expected):
 Option 1: Implement a user interface to configure SanityBot to To-do mapping.
 
 ### Skills
 Essential skills: Python
+
 Nice to have skills: familiarity with django and angular
 
 ### Potential Mentors
@@ -87,6 +89,7 @@ Stretch goal for exceptional students (not required/expected): modernize other c
 
 ### Skills
 Essential skills: Javascript, React
+
 Nice to have skills: Angular, Python
 
 ### Potential Mentors
