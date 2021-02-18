@@ -1,3 +1,6 @@
+# How to Apply
+Read [this document]() to learn how to apply for the GSoC program with Orchestra. Please also check out our [ideas list]().
+
 # Resources
 * [GSoC Main Site](https://developers.google.com/open-source/soc/)
 * [GSoC Announcements](http://groups.google.com/group/google-summer-of-code-announce)
