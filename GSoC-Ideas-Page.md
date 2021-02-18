@@ -38,9 +38,10 @@ Essential skills: Python, Angular/React, HTML
 Nice to have skills: familiarity with web frameworks like django or flask
 
 ### Potential Mentors
-* Aditya Bharadwaj
-* Adam Marcus
-* Murat
+* [adbharadwaj](https://github.com/adbharadwaj)
+* [PyagayElena](https://github.com/PyagayElena)
+* [marcua](https://github.com/marcua)
+* [ashleyhlai](https://github.com/ashleyhlai)
 
 # Project 2: Allow SanityBot to interact with to-dos
 ### Difficulty Level
@@ -67,9 +68,9 @@ Essential skills: Python
 Nice to have skills: familiarity with django and angular
 
 ### Potential Mentors
-* Aditya Bharadwaj
-* Adam Marcus
-* Murat
+* [adbharadwaj](https://github.com/adbharadwaj)
+* [marcua](https://github.com/marcua)
+* [jumasheff](https://github.com/jumasheff)
 
 # Project 3: Modernize Orchestra front-end components
 ### Difficulty Level
@@ -93,9 +94,10 @@ Essential skills: Javascript, React
 Nice to have skills: Angular, Python
 
 ### Potential Mentors
-* Aditya Bharadwaj
-* Adam Marcus
-* Murat
+* [PyagayElena](https://github.com/PyagayElena)
+* [marcua](https://github.com/marcua)
+* [ashleyhlai](https://github.com/ashleyhlai)
+
 
 # Project 4: Improving the Aesthetics and Functionality of the Project Management page
 ### Difficulty Level
@@ -117,9 +119,10 @@ Essential skills: Python, Javascript, HTML
 Nice to have skills: React/Angular
 
 ### Potential Mentors
-* Aditya Bharadwaj
-* Adam Marcus
-* Murat
+* [adbharadwaj](https://github.com/adbharadwaj)
+* [marcua](https://github.com/marcua)
+* [jumasheff](https://github.com/jumasheff)
+
 
 # Project 5: Implement step-by-step onboarding experience for new users
 
@@ -141,9 +144,9 @@ Essential skills: Python, Javascript, HTML
 Nice to have skills: React/Angular
 
 ### Potential Mentors
-* Aditya Bharadwaj
-* Adam Marcus
-* Murat
+* [adbharadwaj](https://github.com/adbharadwaj)
+* [marcua](https://github.com/marcua)
+* [jumasheff](https://github.com/jumasheff)
 
 # Project N: We are open to cool ideas from students
 
